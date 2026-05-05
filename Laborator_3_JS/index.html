@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laborator 3 - JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Formular de Înregistrare</h2>
+        <form id="userForm">
+            <div class="form-group">
+                <label for="nume">Nume și Prenume:</label>
+                <input type="text" id="nume" placeholder="Introduceți numele..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="exemplu@mail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="curs">Cursul de interes:</label>
+                <select id="curs">
+                    <option value="Web Design">Web Design</option>
+                    <option value="Baze de Date">Baze de Date</option>
+                    <option value="Programare VBA">Programare VBA</option>
+                </select>
+            </div>
+
+            <button type="button" onclick="proceseazaDatele()">Trimite Datele</button>
+        </form>
+
+        <div id="raspuns" class="hidden">
+            <h3>Rezultat Procesare:</h3>
+            <p id="mesajFinal"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
